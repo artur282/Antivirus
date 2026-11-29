@@ -11,7 +11,7 @@ export default defineConfig({
   envPrefix: ["VITE_", "TAURI_"],
   build: {
     target: "es2022",
-    minify: "esbuild",
+    minify: "oxc",
     sourcemap: false,
   },
 });
